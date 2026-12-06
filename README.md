@@ -84,6 +84,4 @@ ms,state,sp_cm,raw_cm,pv_cm,fan_pct,loop_us,work_us
 
 `work_us` là thời gian xử lý thật của mỗi vòng, `loop_us` là khoảng cách giữa hai chu kỳ.
 
-## Giấy phép
 
-Chưa chọn. Thêm file `LICENSE` (ví dụ MIT) nếu muốn cho người khác dùng lại.
